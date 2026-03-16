@@ -1,0 +1,5 @@
+com\example\chatdialog\handler\ChatWebSocketHandler.class
+com\example\chatdialog\config\WebSocketConfig.class
+com\example\chatdialog\controller\ChatController.class
+com\example\chatdialog\controller\DialogueController.class
+com\example\chatdialog\ChatDialogApplication.class
